@@ -16,6 +16,7 @@ GEM
       fiber-annotation
       fiber-local (~> 1.1)
       json
+    drb (2.3.2)
     em-websocket (0.5.3)
       eventmachine (>= 0.12.9)
       http_parser.rb (~> 0)
@@ -92,6 +93,9 @@ GEM
       rb-inotify (~> 0.9, >= 0.9.10)
     mercenary (0.4.0)
     mini_portile2 (2.8.9)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
     nokogiri (1.19.4)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -109,6 +113,7 @@ GEM
       hashery (~> 2.0)
       ruby-rc4
       ttfunk
+    prism (2.3.0)
     public_suffix (6.0.2)
     racc (1.8.1)
     rainbow (3.1.1)
@@ -152,6 +157,7 @@ DEPENDENCIES
   jekyll-redirect-from (>= 0.16.0)
   jekyll-sitemap (>= 1.4.0)
   kramdown-parser-gfm (>= 1.1.0)
+  minitest
   nokogiri (~> 1.18)
   rexml (~> 3.4, >= 3.4.2)
 

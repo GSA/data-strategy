@@ -10,3 +10,5 @@ test:
 	bundle exec htmlproofer --check-html --disable-external _site
 qa:
 	bundle exec htmlproofer --check-html _site 
+test-footer: build
+	bundle exec ruby tests/footer_test.rb
