@@ -560,6 +560,17 @@ h4.supplemental-info {
   font-size: inherit;
 }
 
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+body > main {
+  flex: 1 0 auto;
+}
+
 /* to follow rest of site width */
 .usa-footer>.grid-container,
 .usa-footer__nav,
